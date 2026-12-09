@@ -1,3 +1,4 @@
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 800;font-display:swap;src:url('/assets/fonts/montserrat-latin.woff2') format('woff2');}
 :root{
   --black:#0d0d0d;
   --black-2:#161616;
@@ -28,7 +29,7 @@ h1,h2,h3,.display{
   font-style:italic;
 }
 a{color:inherit;text-decoration:none;}
-img{max-width:100%;display:block;}
+img{max-width:100%;height:auto;display:block;}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px;}
 
 /* subtle asphalt texture */
@@ -365,6 +366,25 @@ footer p.sub{color:var(--gray);margin-bottom:34px;}
 @media(max-width:880px){header nav{gap:8px;padding:12px 16px}header nav>.nav-cta{display:none}header .nav-logo{max-width:100%;height:36px;width:auto}header .nav-toggle{display:block!important;position:absolute;width:1px;height:1px;opacity:0}header .nav-menu-label{display:flex!important;align-items:center;justify-content:center;width:44px;height:44px;color:var(--gold-bright);border:1px solid var(--line);font-size:25px;cursor:pointer}header .nav-toggle:focus-visible+.nav-menu-label{outline:2px solid var(--gold-bright)}header .nav-links{display:none;flex-direction:column;align-items:stretch;gap:0;max-height:70vh;overflow:auto}header .nav-toggle:checked~.nav-links{display:flex}header .nav-links a{display:block;padding:12px 8px;min-height:44px;border-top:1px solid var(--line)}header .nav-links .mobile-estimate-link{display:block!important;color:var(--gold-bright);border:1px solid var(--gold);text-align:center;margin-top:8px}header .nav-toggle:checked+.nav-menu-label .menu-open,header .menu-close{display:none}header .nav-toggle:checked+.nav-menu-label .menu-close{display:inline}}
 .service-detail:not(:has(.service-detail-media)){grid-template-columns:1fr;max-width:800px;margin:auto}
 
-/* Authentic project photography behind the homepage hero. */
-.hero{background:linear-gradient(180deg,rgba(8,8,8,.76),rgba(8,8,8,.68) 45%,rgba(8,8,8,.94)),url("../../images/work/driveway-after.jpg") center center / cover no-repeat;background-color:#101010;}
-@media(max-width:600px){.hero{background-position:center,center center;}}
+
+/* Visible project image with a separate contrast overlay. */
+.hero{isolation:isolate;background:#101010;}
+.hero-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 65%;z-index:-2;}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.48),rgba(0,0,0,.64) 65%,rgba(0,0,0,.87));z-index:-1;}
+.hero .sub,.offer-strip span{color:#e4e0d8;}
+.hero .btn-secondary{background:#111b;border-color:#aaa;}
+.hero .offer-strip{background:#111b;}
+.skip-link{position:absolute;left:16px;top:-80px;padding:12px;background:var(--gold-bright);color:#000;z-index:100;}
+.skip-link:focus{top:10px;}
+:focus-visible{outline:3px solid var(--gold-bright);outline-offset:4px;}
+.contact-preference{border:0;min-width:0;}
+.contact-preference legend{font-size:12px;color:var(--gray);margin-bottom:8px;text-transform:uppercase;letter-spacing:.08em;}
+.field input[type="text"],.field input[type="tel"],.field input[type="email"],.field select,.field textarea{border-color:#79766e;}
+.minor-heading{font-size:17px;margin-bottom:6px;}
+.gallery-item .minor-heading{font-size:14px;}
+.value-card .minor-heading{font-size:15px;color:var(--gold-bright);}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:600px){.hero-background{object-position:52% 65%}.contact-line{font-size:27px}.footer-meta{overflow-wrap:anywhere}.hero{padding-top:45px}.hero-logo{max-width:340px}.offer-strip{padding:12px 14px}}
+
+.footer-links a{display:inline-flex;align-items:center;min-height:44px;}
+footer>.sub{margin-top:22px;}
