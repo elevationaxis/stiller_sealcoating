@@ -388,3 +388,5 @@ footer p.sub{color:var(--gray);margin-bottom:34px;}
 
 .footer-links a{display:inline-flex;align-items:center;min-height:44px;}
 footer>.sub{margin-top:22px;}
+
+.legal-content{max-width:820px;padding-top:48px;padding-bottom:48px;}.legal-content h1{font-size:30px;}.legal-content h2{font-size:20px;margin-top:28px;}.legal-content p{margin:16px 0;color:#c7c4bd;}.legal-content a{color:var(--gold-bright);text-decoration:underline;}.nav-logo{max-width:150px;}
