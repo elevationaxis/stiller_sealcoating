@@ -1,15 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6KLZYMCQMT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-6KLZYMCQMT');
-</script>
+<script src="/assets/site.js" defer></script>
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,32 +12,34 @@
 <meta property="og:title" content="Sealcoating &amp; Crack Filling Services | Stiller Sealcoating">
 <meta property="og:description" content="Driveway sealcoating, crack filling, commercial asphalt maintenance, and HOA &amp; multi-family lot care in Central Indiana.">
 <meta property="og:image" content="https://stillersealcoating.com/og-image.png">
-<meta property="og:url" content="https://stillersealcoating.com/services.html">
+<meta property="og:url" content="https://stillersealcoating.com/services">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sealcoating &amp; Crack Filling Services | Stiller Sealcoating">
 <meta name="twitter:description" content="Driveway sealcoating, crack filling, commercial asphalt maintenance, and HOA &amp; multi-family lot care in Central Indiana.">
 <meta name="twitter:image" content="https://stillersealcoating.com/og-image.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Rajdhani:ital,wght@0,500;0,600;0,700;1,700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="canonical" href="https://stillersealcoating.com/services">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header>
-  <nav>
-    <a href="index.html"><img src="stiller-logo.png" alt="Stiller Sealcoating" class="nav-logo"></a>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="services.html" class="active">Services</a>
-      <a href="our-work.html">Our Work</a>
-      <a href="about.html">About</a>
-      <a href="service-areas.html">Service Areas</a>
-    </div>
-    <a href="estimate.html" class="nav-cta">Free Estimate</a>
+  <nav aria-label="Main navigation">
+    <a href="/"><img src="/assets/nav-logo.webp" width="600" height="180" alt="Stiller Sealcoating" class="nav-logo"></a>
+    <input type="checkbox" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu"><label class="nav-menu-label" for="nav-toggle"><span class="menu-open" aria-hidden="true">☰</span><span class="menu-close" aria-hidden="true">×</span></label><div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/services" class="active">Services</a>
+      <a href="/our-work">Our Work</a>
+      <a href="/about">About</a>
+      <a href="/service-areas">Service Areas</a>
+    <a href="/estimate" class="mobile-estimate-link">Free Estimate</a></div>
+    <a href="/estimate" class="nav-cta">Free Estimate</a>
   </nav>
 </header>
+<main id="main">
 
 <section class="page-hero">
   <div class="eyebrow">WHAT WE DO</div>
@@ -57,7 +51,7 @@
 
   <div class="service-detail">
     <div class="service-detail-media">
-      <img src="images/work/driveway-after.jpg" alt="Freshly sealcoated residential driveway" loading="lazy">
+      <img src="/images/work/driveway-after.webp" width="1200" height="1600" alt="Freshly sealcoated residential driveway" loading="lazy">
     </div>
     <div class="service-detail-copy">
       <div class="eyebrow">01 &mdash; RESIDENTIAL</div>
@@ -68,30 +62,30 @@
         <li>Cracks addressed prior to sealcoating</li>
         <li>Most driveways completed in a single day</li>
       </ul>
-      <a href="estimate.html" class="btn-primary">Get a Free Estimate</a>
+      <a href="/driveway-sealcoating" class="btn-primary">Explore Service</a>
     </div>
   </div>
 
   <div class="service-detail reverse">
     <div class="service-detail-media">
-      <img src="images/work/crew-crack-filling-01.jpg" alt="Stiller Sealcoating crew filling a driveway crack" loading="lazy">
+      <img src="/images/work/crew-crack-filling-01.webp" width="1200" height="1600" alt="Stiller Sealcoating crew filling a driveway crack" loading="lazy">
     </div>
     <div class="service-detail-copy">
       <div class="eyebrow">02 &mdash; CRACK FILLING &amp; REPAIR</div>
       <h2>Crack Filling &amp; Repair</h2>
       <p>Left alone, a small crack lets water underneath the surface &mdash; and that's where real damage starts. We fill cracks with hot-pour rubberized sealant before they have a chance to spread.</p>
       <ul>
-        <li>Included free with every seal coat this month</li>
+        <li>Crack assessment before sealcoating</li>
         <li>Hot-applied rubberized crack sealant</li>
         <li>Helps prevent potholes and surface breakup</li>
       </ul>
-      <a href="estimate.html" class="btn-primary">Get a Free Estimate</a>
+      <a href="/crack-filling" class="btn-primary">Explore Service</a>
     </div>
   </div>
 
   <div class="service-detail">
     <div class="service-detail-media">
-      <img src="images/work/crew-heating-sealant-01.jpg" alt="Crew preparing sealant for a commercial lot" loading="lazy">
+      <img src="/images/work/crew-heating-sealant-01.webp" width="1200" height="1600" alt="Crew preparing sealant for a commercial lot" loading="lazy">
     </div>
     <div class="service-detail-copy">
       <div class="eyebrow">03 &mdash; COMMERCIAL</div>
@@ -102,13 +96,13 @@
         <li>Crack filling and sealcoating for small-to-mid-size lots</li>
         <li>Contact us to discuss your property's needs</li>
       </ul>
-      <a href="estimate.html" class="btn-primary">Get a Free Estimate</a>
+      <a href="/commercial-sealcoating" class="btn-primary">Explore Service</a>
     </div>
   </div>
 
   <div class="service-detail reverse">
     <div class="service-detail-media">
-      <img src="images/work/crew-crack-filling-03.jpg" alt="Crew sealcoating a neighborhood lot" loading="lazy">
+      <img src="/images/work/crew-crack-filling-03.webp" width="1200" height="1600" alt="Crew sealcoating a neighborhood lot" loading="lazy">
     </div>
     <div class="service-detail-copy">
       <div class="eyebrow">04 &mdash; HOA &amp; MULTI-FAMILY</div>
@@ -119,7 +113,7 @@
         <li>One point of contact from quote through completion</li>
         <li>Contact us to discuss your community's needs</li>
       </ul>
-      <a href="estimate.html" class="btn-primary">Get a Free Estimate</a>
+      <a href="/hoa-multifamily" class="btn-primary">Explore Service</a>
     </div>
   </div>
 
@@ -134,22 +128,23 @@
   </div>
 </section>
 
+</main>
 <footer id="quote">
   <div class="eyebrow">GET YOUR FREE ESTIMATE</div>
   <h2>Ready to Restore Your Driveway?</h2>
-  <p class="sub">Text or call for a same-day quote, or request an estimate online.</p>
+  <p class="sub">Call, text or request an estimate online to discuss your project.</p>
   <a href="tel:4632619621" class="contact-line">463-261-9621</a>
   <p class="sub" style="margin-bottom:0;">stillersealcoating.com &nbsp;&bull;&nbsp; <a href="mailto:Devon@StillerSealcoating.com" style="border-bottom:1px solid var(--line);">Devon@StillerSealcoating.com</a></p>
 
   <div class="footer-links">
-    <a href="index.html">Home</a>
-    <a href="services.html">Services</a>
-    <a href="our-work.html">Our Work</a>
-    <a href="about.html">About</a>
-    <a href="service-areas.html">Service Areas</a>
-    <a href="estimate.html">Free Estimate</a>
-    <a href="privacy-policy.html">Privacy Policy</a>
-    <a href="terms-of-use.html">Terms of Use</a>
+    <a href="/">Home</a>
+    <a href="/services">Services</a>
+    <a href="/our-work">Our Work</a>
+    <a href="/about">About</a>
+    <a href="/service-areas">Service Areas</a>
+    <a href="/estimate">Free Estimate</a>
+    <a href="/privacy-policy">Privacy Policy</a>
+    <a href="/terms-of-use">Terms of Use</a>
   </div>
 
   <div class="footer-meta">

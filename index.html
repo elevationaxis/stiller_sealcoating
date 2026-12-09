@@ -1,36 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6KLZYMCQMT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-6KLZYMCQMT');
-</script>
+<script src="/assets/site.js" defer></script>
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Stiller Sealcoating | Driveway &amp; Parking Lot Sealcoating in Central Indiana</title>
-<meta name="description" content="Locally owned driveway and parking lot sealcoating serving Camby, Monrovia, Mooresville &amp; the west Indianapolis metro. Free crack filling with every seal coat. Free estimates, same-day quotes.">
+<meta name="description" content="Locally owned driveway and parking lot sealcoating serving Camby, Monrovia, Mooresville &amp; the west Indianapolis metro. Request a free estimate for residential or commercial pavement maintenance.">
 
 <!-- Open Graph / social preview -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Stiller Sealcoating | Camby &amp; Mooresville, IN">
-<meta property="og:description" content="Professional driveway and parking lot sealcoating. Free crack filling with every seal coat. Free estimates, same-day quotes.">
+<meta property="og:description" content="Professional driveway and parking lot sealcoating. Request a free estimate for residential or commercial pavement maintenance.">
 <meta property="og:image" content="https://stillersealcoating.com/og-image.png">
-<meta property="og:url" content="https://stillersealcoating.com">
+<meta property="og:url" content="https://stillersealcoating.com/">
 
 <!-- Twitter/X card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Stiller Sealcoating | Camby &amp; Mooresville, IN">
-<meta name="twitter:description" content="Professional driveway and parking lot sealcoating. Free crack filling with every seal coat.">
+<meta name="twitter:description" content="Professional driveway and parking lot sealcoating. Request an advance estimate for spring.">
 <meta name="twitter:image" content="https://stillersealcoating.com/og-image.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Rajdhani:ital,wght@0,500;0,600;0,700;1,700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://stillersealcoating.com/">
+<link rel="preload" as="image" fetchpriority="high" href="/images/work/hero-driveway.webp" media="(min-width:601px)">
+<link rel="preload" as="image" fetchpriority="high" href="/images/work/hero-mobile.webp" media="(max-width:600px)">
 <link rel="stylesheet" href="assets/css/style.css">
 
 <script type="application/ld+json">
@@ -47,34 +41,37 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header>
-  <nav>
-    <a href="index.html"><img src="stiller-logo.png" alt="Stiller Sealcoating" class="nav-logo"></a>
-    <div class="nav-links">
-      <a href="index.html" class="active">Home</a>
-      <a href="services.html">Services</a>
-      <a href="our-work.html">Our Work</a>
-      <a href="about.html">About</a>
-      <a href="service-areas.html">Service Areas</a>
-    </div>
-    <a href="estimate.html" class="nav-cta">Free Estimate</a>
+  <nav aria-label="Main navigation">
+    <a href="/"><img src="/assets/nav-logo.webp" width="600" height="180" alt="Stiller Sealcoating" class="nav-logo"></a>
+    <input type="checkbox" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu"><label class="nav-menu-label" for="nav-toggle"><span class="menu-open" aria-hidden="true">☰</span><span class="menu-close" aria-hidden="true">×</span></label><div class="nav-links">
+      <a href="/" class="active">Home</a>
+      <a href="/services">Services</a>
+      <a href="/our-work">Our Work</a>
+      <a href="/about">About</a>
+      <a href="/service-areas">Service Areas</a>
+    <a href="/estimate" class="mobile-estimate-link">Free Estimate</a></div>
+    <a href="/estimate" class="nav-cta">Free Estimate</a>
   </nav>
 </header>
+<main id="main">
 
 <section class="hero">
+<picture><source media="(max-width:600px)" srcset="/images/work/hero-mobile.webp"><img class="hero-background" src="/images/work/hero-driveway.webp" width="1200" height="800" alt="" fetchpriority="high"></picture>
   <div class="hero-wordmark">
-    <img src="stiller-logo.png" alt="Stiller Sealcoating — Protect. Preserve. Perform." class="hero-logo">
+    <img src="/stiller-logo.webp" width="800" height="450" alt="Stiller Sealcoating — Protect. Preserve. Perform." class="hero-logo">
   </div>
   <div class="eyebrow">LOCALLY OWNED &middot; CENTRAL INDIANA</div>
-  <h1>Your Driveway <em>Deserves Better.</em></h1>
-  <p class="sub">Professional sealcoating and crack filling that helps protect your asphalt, restore curb appeal, and keep your driveway looking its best.</p>
+  <h1>Protect Your Pavement.<br><em>Preserve Your Investment.</em></h1>
+  <p class="sub">Residential driveway and commercial parking lot sealcoating, crack filling and pavement maintenance across central Indiana.</p>
   <div class="hero-ctas">
-    <a href="estimate.html" class="btn-primary">Get a Free Estimate</a>
-    <a href="our-work.html" class="btn-secondary">View Our Work</a>
+    <a href="/estimate" class="btn-primary">Get a Free Estimate</a>
+    <a href="/our-work" class="btn-secondary">View Our Work</a>
   </div>
   <div class="offer-strip">
-    <span><strong>Free crack filling</strong> with every seal coat &mdash; this month only</span>
+    <span><strong>Planning for spring 2027?</strong> Request an advance estimate.</span>
   </div>
 </section>
 
@@ -83,7 +80,7 @@
     <div class="item">Locally Owned</div>
     <div class="item">Free Estimates</div>
     <div class="item">Fully Insured</div>
-    <div class="item">Same-Day Quotes</div>
+    <div class="item">Project Planning</div>
   </div>
 </div>
 
@@ -97,25 +94,25 @@
       <span class="num">01</span>
       <h3>Driveway Sealcoating</h3>
       <p>Residential driveways sealed and protected against Indiana's freeze-thaw cycles.</p>
-      <a href="services.html" class="card-link">Learn More &rarr;</a>
+      <a href="/driveway-sealcoating" class="card-link">Learn More &rarr;</a>
     </div>
     <div class="service-card">
       <span class="num">02</span>
       <h3>Crack Filling &amp; Repair</h3>
-      <p>Cracks filled before they spread &mdash; included free with every seal coat this month.</p>
-      <a href="services.html" class="card-link">Learn More &rarr;</a>
+      <p>Address surface cracks as part of a planned pavement maintenance project.</p>
+      <a href="/crack-filling" class="card-link">Learn More &rarr;</a>
     </div>
     <div class="service-card">
       <span class="num">03</span>
       <h3>Commercial Asphalt Maintenance</h3>
       <p>Strip malls, offices, and small business lots kept clean and professional.</p>
-      <a href="services.html" class="card-link">Learn More &rarr;</a>
+      <a href="/commercial-sealcoating" class="card-link">Learn More &rarr;</a>
     </div>
     <div class="service-card">
       <span class="num">04</span>
       <h3>HOA &amp; Multi-Family</h3>
       <p>Neighborhood and community lots maintained on a predictable schedule.</p>
-      <a href="services.html" class="card-link">Learn More &rarr;</a>
+      <a href="/hoa-multifamily" class="card-link">Learn More &rarr;</a>
     </div>
   </div>
 </section>
@@ -127,20 +124,20 @@
   </div>
   <div class="gallery-grid">
     <div class="gallery-item">
-      <img src="images/work/driveway-after.jpg" alt="Freshly sealcoated residential driveway" loading="lazy">
-      <div class="cap"><h4>Driveway Sealcoating</h4><p>Fresh seal coat, ready for use</p></div>
+      <img src="/images/work/driveway-after.webp" width="1200" height="1600" alt="Freshly sealcoated residential driveway" loading="lazy">
+      <div class="cap"><h3 class="minor-heading">Driveway Sealcoating</h3><p>Completed sealcoating project</p></div>
     </div>
     <div class="gallery-item">
-      <img src="images/work/crew-crack-filling-01.jpg" alt="Stiller Sealcoating crew filling driveway cracks" loading="lazy">
-      <div class="cap"><h4>Crack Filling</h4><p>Cracks sealed before they spread</p></div>
+      <img src="/images/work/crew-crack-filling-01.webp" width="1200" height="1600" alt="Stiller Sealcoating crew filling driveway cracks" loading="lazy">
+      <div class="cap"><h3 class="minor-heading">Crack Filling</h3><p>Cracks sealed before they spread</p></div>
     </div>
     <div class="gallery-item">
-      <img src="images/work/crew-heating-sealant-01.jpg" alt="Crew heating rubberized crack filler on-site" loading="lazy">
-      <div class="cap"><h4>On-Site Prep</h4><p>Material heated and applied on-site</p></div>
+      <img src="/images/work/crew-heating-sealant-01.webp" width="1200" height="1600" alt="Crew heating rubberized crack filler on-site" loading="lazy">
+      <div class="cap"><h3 class="minor-heading">On-Site Prep</h3><p>Material heated and applied on-site</p></div>
     </div>
   </div>
   <div style="text-align:center;margin-top:46px;">
-    <a href="our-work.html" class="btn-secondary">See More Projects</a>
+    <a href="/our-work" class="btn-secondary">See More Projects</a>
   </div>
 </section>
 
@@ -152,19 +149,19 @@
   <div class="process-list">
     <div class="process-item">
       <div class="step">01</div>
-      <div><h4>Text or call for a free quote</h4><p>Send a photo of your driveway or lot &mdash; most jobs are quoted same day.</p></div>
+      <div><h3 class="minor-heading">Text or call for a free quote</h3><p>Send project details and a photo of your driveway or lot to help us assess the work.</p></div>
     </div>
     <div class="process-item">
       <div class="step">02</div>
-      <div><h4>We schedule around your week</h4><p>Weekday and weekend slots available. We work around your schedule, not ours.</p></div>
+      <div><h3 class="minor-heading">We schedule around your week</h3><p>Discuss your access needs and preferred timing. Availability depends on weather and the project schedule.</p></div>
     </div>
     <div class="process-item">
       <div class="step">03</div>
-      <div><h4>One-day application</h4><p>Cracks filled, surface sealed, and cleaned up before we leave &mdash; most jobs done in a single day.</p></div>
+      <div><h3 class="minor-heading">Preparation and application</h3><p>Your written estimate will identify preparation, crack filling and sealcoating included in your project.</p></div>
     </div>
     <div class="process-item">
       <div class="step">04</div>
-      <div><h4>Cured and protected by the weekend</h4><p>We'll text you photos of the finished job and care instructions while it cures.</p></div>
+      <div><h3 class="minor-heading">Project-specific care instructions</h3><p>Follow the care instructions provided for your project. Reopening depends on weather, materials and curing conditions.</p></div>
     </div>
   </div>
 </section>
@@ -175,22 +172,22 @@
       <div class="eyebrow">WHO WE ARE</div>
       <h2 style="font-size:clamp(24px,3.5vw,34px);margin-bottom:16px;">Real People. Real Work. Pride in Every Project.</h2>
       <p>Stiller Sealcoating is a locally owned, hands-on crew that shows up, does the work right, and cleans up before they leave. Every project &mdash; big or small &mdash; gets the same attention to detail.</p>
-      <a href="about.html" class="btn-secondary">Meet the Crew</a>
+      <a href="/about" class="btn-secondary">Meet the Crew</a>
     </div>
     <div class="about-photos">
-      <img src="images/work/crew-heating-sealant-02.jpg" alt="Stiller Sealcoating crew heating crack sealant" loading="lazy">
-      <img src="images/work/crack-filling-solo-01.jpg" alt="Crew member applying crack filler" loading="lazy">
-      <img src="images/work/crew-crack-filling-02.jpg" alt="Stiller Sealcoating crew at work" loading="lazy">
+      <img src="/images/work/crew-heating-sealant-02.webp" width="1200" height="1600" alt="Stiller Sealcoating crew heating crack sealant" loading="lazy">
+      <img src="/images/work/crack-filling-solo-01.webp" width="1200" height="1600" alt="Crew member applying crack filler" loading="lazy">
+      <img src="/images/work/crew-crack-filling-02.webp" width="1200" height="1600" alt="Stiller Sealcoating crew at work" loading="lazy">
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="referral" style="margin-left:auto;margin-right:auto;">
-    <div class="eyebrow" style="text-align:center;">REFERRAL PROGRAM</div>
-    <h2>Send a neighbor, save $25</h2>
-    <p>Know someone whose driveway needs work? You get $25 off and they get $25 off when they book their first seal coat with us.</p>
-    <a href="estimate.html" class="btn-primary">Refer a Neighbor</a>
+    <div class="eyebrow" style="text-align:center;">NEIGHBORHOOD PROJECTS</div>
+    <h2>Planning work with a neighbor?</h2>
+    <p>Tell us about nearby properties that need pavement maintenance so we can discuss project scope and scheduling.</p>
+    <a href="/estimate" class="btn-primary">Discuss Your Project</a>
   </div>
 </section>
 
@@ -212,29 +209,32 @@
     <span>Martinsville</span>
   </div>
   <div style="text-align:center;margin-top:36px;">
-    <a href="service-areas.html" class="card-link" style="font-size:12.5px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--gold);">View All Service Areas &rarr;</a>
+    <a href="/service-areas" class="card-link" style="font-size:12.5px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--gold);">View All Service Areas &rarr;</a>
   </div>
 </section>
 
+</main>
 <footer id="quote">
   <div class="eyebrow">GET YOUR FREE ESTIMATE</div>
-  <h2>Ready to Restore Your Driveway?</h2>
-  <p class="sub">Text or call for a same-day quote, or request an estimate online. Most driveways scheduled within the week.</p>
+  <h2>Ready to Protect Your Pavement?</h2>
+  <p class="sub">Request an estimate for your driveway, parking lot or community pavement maintenance project.</p>
   <a href="tel:4632619621" class="contact-line">463-261-9621</a>
   <p class="sub" style="margin-bottom:0;">stillersealcoating.com &nbsp;&bull;&nbsp; <a href="mailto:Devon@StillerSealcoating.com" style="border-bottom:1px solid var(--line);">Devon@StillerSealcoating.com</a></p>
 
   <div class="footer-links">
-    <a href="index.html">Home</a>
-    <a href="services.html">Services</a>
-    <a href="our-work.html">Our Work</a>
-    <a href="about.html">About</a>
-    <a href="service-areas.html">Service Areas</a>
-    <a href="estimate.html">Free Estimate</a>
-    <a href="privacy-policy.html">Privacy Policy</a>
-    <a href="terms-of-use.html">Terms of Use</a>
+    <a href="/">Home</a>
+    <a href="/services">Services</a>
+    <a href="/our-work">Our Work</a>
+    <a href="/about">About</a>
+    <a href="/service-areas">Service Areas</a>
+    <a href="/estimate">Free Estimate</a>
+    <a href="/faq">FAQ</a>
+    <a href="/privacy-policy">Privacy Policy</a>
+    <a href="/terms-of-use">Terms of Use</a>
   </div>
 
-  <div class="footer-meta">
+  <p class="sub">Need grading, stone work or asphalt patching? Visit our sister company <a href="https://stillersiteservices.com/">Stiller Site Services</a>.</p>
+<div class="footer-meta">
     &copy; 2026 Stiller Sealcoating. Locally owned &amp; operated, serving Camby &amp; Monrovia, Indiana.
   </div>
 </footer>

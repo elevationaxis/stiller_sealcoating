@@ -1,0 +1,18 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+[build]
+  publish = "."
+
+[context.deploy-preview]
+  command = "printf '/*\\n  X-Robots-Tag: noindex, nofollow\\n' > _headers"
+
+[context.branch-deploy]
+  command = "printf '/*\\n  X-Robots-Tag: noindex, nofollow\\n' > _headers"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

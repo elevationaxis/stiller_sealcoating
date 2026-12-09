@@ -1,15 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6KLZYMCQMT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-6KLZYMCQMT');
-</script>
+<script src="/assets/site.js" defer></script>
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,37 +12,39 @@
 <meta property="og:title" content="Get a Free Estimate | Stiller Sealcoating">
 <meta property="og:description" content="Request a free sealcoating or crack filling estimate. Call, text, or submit your project details online.">
 <meta property="og:image" content="https://stillersealcoating.com/og-image.png">
-<meta property="og:url" content="https://stillersealcoating.com/estimate.html">
+<meta property="og:url" content="https://stillersealcoating.com/estimate">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Get a Free Estimate | Stiller Sealcoating">
 <meta name="twitter:description" content="Request a free sealcoating or crack filling estimate. Call, text, or submit your project details online.">
 <meta name="twitter:image" content="https://stillersealcoating.com/og-image.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Rajdhani:ital,wght@0,500;0,600;0,700;1,700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="canonical" href="https://stillersealcoating.com/estimate">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header>
-  <nav>
-    <a href="index.html"><img src="stiller-logo.png" alt="Stiller Sealcoating" class="nav-logo"></a>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="services.html">Services</a>
-      <a href="our-work.html">Our Work</a>
-      <a href="about.html">About</a>
-      <a href="service-areas.html">Service Areas</a>
-    </div>
-    <a href="estimate.html" class="nav-cta">Free Estimate</a>
+  <nav aria-label="Main navigation">
+    <a href="/"><img src="/assets/nav-logo.webp" width="600" height="180" alt="Stiller Sealcoating" class="nav-logo"></a>
+    <input type="checkbox" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu"><label class="nav-menu-label" for="nav-toggle"><span class="menu-open" aria-hidden="true">☰</span><span class="menu-close" aria-hidden="true">×</span></label><div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/services">Services</a>
+      <a href="/our-work">Our Work</a>
+      <a href="/about">About</a>
+      <a href="/service-areas">Service Areas</a>
+    <a href="/estimate" class="mobile-estimate-link">Free Estimate</a></div>
+    <a href="/estimate" class="nav-cta">Free Estimate</a>
   </nav>
 </header>
+<main id="main">
 
 <section class="page-hero">
   <div class="eyebrow">GET A FREE ESTIMATE</div>
   <h1>Request Your Free Estimate</h1>
-  <p class="sub">Tell us about your project and we'll follow up with a straightforward quote &mdash; most requests get a same-day response.</p>
+  <p class="sub">Tell us about your project and we'll follow up with a straightforward quote.</p>
 </section>
 
 <section class="section" style="padding-top:20px;">
@@ -61,18 +55,19 @@
     </div>
 
     <!-- Netlify Forms: submissions appear in Netlify > Forms. Enable email notifications in Netlify site settings. -->
-    <form class="estimate-form" name="estimate" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data">
+    <noscript><p class="form-note">Please include both phone and email when JavaScript is disabled, so your preferred contact method is available.</p></noscript>
+<form class="estimate-form" name="estimate" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data">
       <input type="hidden" name="form-name" value="estimate">
       <input type="hidden" name="subject" value="New Stiller Sealcoating estimate request">
       <p style="display:none" aria-hidden="true"><label>Leave this field blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div class="form-row">
         <div class="field">
           <label for="name">Full Name</label>
-          <input type="text" id="name" name="name" required>
+          <input type="text" id="name" name="name" autocomplete="name" required>
         </div>
         <div class="field">
-          <label for="phone">Phone Number</label>
-          <input type="tel" id="phone" name="phone" required>
+          <label for="phone">Phone Number (for calls or texts)</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" required>
         </div>
       </div>
 
@@ -94,48 +89,51 @@
       </div>
 
       <div class="field">
-        <label for="description">Project Description</label>
+        <div class="field"><label for="timing">Preferred project timing (optional)</label><select id="timing" name="timing"><option value="">Select timing</option><option>Spring 2027</option><option>Summer 2027</option><option>Flexible / planning ahead</option></select></div><div class="field"><label for="company">Company or association (optional)</label><input type="text" id="company" name="company" autocomplete="organization"></div><label for="description">Project Description</label>
         <textarea id="description" name="description" placeholder="Tell us about the size of the area, condition of the asphalt, and anything else that would help us quote your project."></textarea>
       </div>
 
       <div class="field">
-        <label>Preferred Contact Method</label>
+        <fieldset class="contact-preference"><legend>Preferred Contact Method</legend>
         <div class="radio-group">
           <label><input type="radio" name="contact-method" value="phone" checked> Phone Call</label>
           <label><input type="radio" name="contact-method" value="text"> Text</label>
           <label><input type="radio" name="contact-method" value="email"> Email</label>
         </div>
-      </div>
+      </fieldset></div>
 
       <div class="field">
-        <label for="email">Email (optional)</label>
-        <input type="email" id="email" name="email">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
       </div>
 
       <div class="field">
         <label for="photos">Photos (optional)</label>
-        <input type="file" id="photos" name="photos" accept="image/*" multiple>
+        <input type="file" id="photos" name="photos" accept="image/jpeg,image/png,image/webp" aria-describedby="photo-help">
+<p id="photo-help" class="form-note">One JPG, PNG or WebP photo, up to 8 MB. For more photos, contact us directly.</p>
       </div>
 
       <div class="form-submit">
         <button type="submit" class="btn-primary" style="width:100%;border:none;">Send Request</button>
-        <p class="form-note">We'll get back to you by your preferred contact method, usually the same day.</p>
+        <p class="form-note">We'll get back to you by your preferred contact method, as soon as possible.</p>
       </div>
-    </form>
+    <p class="form-note" style="margin-top:12px">By submitting this request, you agree that Stiller Sealcoating may contact you about your inquiry using your selected contact method. This is not consent to marketing messages. See our <a href="/privacy-policy" style="text-decoration:underline;color:inherit">Privacy Policy</a> and <a href="/terms-of-use" style="text-decoration:underline;color:inherit">Terms of Use</a>.</p>
+</form>
 
   </div>
 </section>
 
+</main>
 <footer>
   <div class="footer-links">
-    <a href="index.html">Home</a>
-    <a href="services.html">Services</a>
-    <a href="our-work.html">Our Work</a>
-    <a href="about.html">About</a>
-    <a href="service-areas.html">Service Areas</a>
-    <a href="estimate.html">Free Estimate</a>
-    <a href="privacy-policy.html">Privacy Policy</a>
-    <a href="terms-of-use.html">Terms of Use</a>
+    <a href="/">Home</a>
+    <a href="/services">Services</a>
+    <a href="/our-work">Our Work</a>
+    <a href="/about">About</a>
+    <a href="/service-areas">Service Areas</a>
+    <a href="/estimate">Free Estimate</a>
+    <a href="/privacy-policy">Privacy Policy</a>
+    <a href="/terms-of-use">Terms of Use</a>
   </div>
 
   <div class="footer-meta">
